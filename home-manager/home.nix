@@ -72,6 +72,7 @@ in
       pkg-config
       unzip
       vis
+      ngrok
 
       zsh-autosuggestions
       zsh-syntax-highlighting
