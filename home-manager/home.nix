@@ -72,7 +72,7 @@ in
       pkg-config
       unzip
       vis
-      ngrok
+      # ngrok // can't install because it's unfree
 
       zsh-autosuggestions
       zsh-syntax-highlighting
